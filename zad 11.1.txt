@@ -1,0 +1,4 @@
+1.gdy dodamy nowy logger będziemy musieli wszędzie go dodać co będzie zwracał itp. powstaną kolejne ify.
+2.Kod jest trudny w utrzymaniu ponieważ jeśli chcemy dodac/usunąć cos będziemy musieli szukac tego w całym kodzie a nie w odpowiednim miejsciu przez co będzie więcej pracy
+3. polimorfizm mogłby rozwiazac te problemy ułatwiając czytelność kodu plus nie trzeba by było szukac po całym kodzie części do loggera, łatwiejsza rozbudowa kodu bo mniej do roboty
+4.tworzymy interfejs do loggera i dodajemy metode logujaca , reszta loggerow do innych typow plików np. baza, konsola itp. będą musiały mieć tylko metode logujaca  z interfejsu logowania do pliku i powinno smisgac
